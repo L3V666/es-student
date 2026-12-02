@@ -4,6 +4,11 @@
 #include <stdint.h>
 
 void platform_master_init(void);
+void platform_start_core1(void (*entry)(void));
+// Инициализация и светодиод принадлежат ядру 1.
+void platform_slave_init(void);
+void platform_led_set(bool on);
+uint32_t platform_time_ms(void);
 bool platform_i2c_write(uint8_t address, uint8_t reg, uint8_t value);
 bool platform_i2c_read(uint8_t address, uint8_t reg, uint8_t *value);
 
