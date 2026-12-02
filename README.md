@@ -75,3 +75,5 @@
 [![4.1.4 Доступ к ведомому устройству по I²C](https://github.com/L3V666/es-student/actions/workflows/check-4-1-4.yml/badge.svg)](https://github.com/L3V666/es-student/actions/workflows/check-4-1-4.yml)
 
 [![4.1.5 Доступ к ведомому устройству по SPI](https://github.com/L3V666/es-student/actions/workflows/check-4-1-5.yml/badge.svg)](https://github.com/L3V666/es-student/actions/workflows/check-4-1-5.yml)
+
+[![4.2.1 Инициализация драйвера BME280](https://github.com/L3V666/es-student/actions/workflows/check-4-2-1.yml/badge.svg)](https://github.com/L3V666/es-student/actions/workflows/check-4-2-1.yml)
