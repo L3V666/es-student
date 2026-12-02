@@ -77,3 +77,5 @@
 [![4.1.5 Доступ к ведомому устройству по SPI](https://github.com/L3V666/es-student/actions/workflows/check-4-1-5.yml/badge.svg)](https://github.com/L3V666/es-student/actions/workflows/check-4-1-5.yml)
 
 [![4.2.1 Инициализация драйвера BME280](https://github.com/L3V666/es-student/actions/workflows/check-4-2-1.yml/badge.svg)](https://github.com/L3V666/es-student/actions/workflows/check-4-2-1.yml)
+
+[![4.2.2 Однократное измерение BME280](https://github.com/L3V666/es-student/actions/workflows/check-4-2-2.yml/badge.svg)](https://github.com/L3V666/es-student/actions/workflows/check-4-2-2.yml)
