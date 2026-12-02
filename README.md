@@ -71,3 +71,5 @@
 [![4.1.2 Ведущий SPI](https://github.com/L3V666/es-student/actions/workflows/check-4-1-2.yml/badge.svg)](https://github.com/L3V666/es-student/actions/workflows/check-4-1-2.yml)
 
 [![4.1.3 Ведомое устройство на втором ядре](https://github.com/L3V666/es-student/actions/workflows/check-4-1-3.yml/badge.svg)](https://github.com/L3V666/es-student/actions/workflows/check-4-1-3.yml)
+
+[![4.1.4 Доступ к ведомому устройству по I²C](https://github.com/L3V666/es-student/actions/workflows/check-4-1-4.yml/badge.svg)](https://github.com/L3V666/es-student/actions/workflows/check-4-1-4.yml)

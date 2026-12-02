@@ -14,6 +14,7 @@ add_library(platform STATIC platform/platform.c)
 target_include_directories(platform PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
 target_link_libraries(platform PRIVATE
     pico_stdlib
+    pico_i2c_slave
     pico_multicore
     hardware_spi
     hardware_i2c
