@@ -79,3 +79,5 @@
 [![4.2.1 Инициализация драйвера BME280](https://github.com/L3V666/es-student/actions/workflows/check-4-2-1.yml/badge.svg)](https://github.com/L3V666/es-student/actions/workflows/check-4-2-1.yml)
 
 [![4.2.2 Однократное измерение BME280](https://github.com/L3V666/es-student/actions/workflows/check-4-2-2.yml/badge.svg)](https://github.com/L3V666/es-student/actions/workflows/check-4-2-2.yml)
+
+[![4.2.3 Измерения BME280 в физических величинах](https://github.com/L3V666/es-student/actions/workflows/check-4-2-3.yml/badge.svg)](https://github.com/L3V666/es-student/actions/workflows/check-4-2-3.yml)
