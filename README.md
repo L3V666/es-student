@@ -85,3 +85,5 @@
 [![4.2.4 Телеметрия BME280](https://github.com/L3V666/es-student/actions/workflows/check-4-2-4.yml/badge.svg)](https://github.com/L3V666/es-student/actions/workflows/check-4-2-4.yml)
 
 [![4.3.1 Подключение ILI9341](https://github.com/L3V666/es-student/actions/workflows/check-4-3-1.yml/badge.svg)](https://github.com/L3V666/es-student/actions/workflows/check-4-3-1.yml)
+
+[![4.3.2 Драйвер ILI9341](https://github.com/L3V666/es-student/actions/workflows/check-4-3-2.yml/badge.svg)](https://github.com/L3V666/es-student/actions/workflows/check-4-3-2.yml)
