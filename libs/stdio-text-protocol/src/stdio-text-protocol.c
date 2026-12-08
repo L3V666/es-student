@@ -15,7 +15,7 @@ void stdio_text_protocol_init(void)
     command = (command_t){0};
 }
 
-static const command_t *parse_line(void)
+static const command_t *parse_line(bool keep_tail)
 {
     command = (command_t){.truncated = overflow};
     char *cursor = line;
@@ -47,7 +47,12 @@ static const command_t *parse_line(void)
         }
         else
         {
-            command.truncated = true;
+            if (keep_tail)
+                command.tail = word;
+            else
+                command.truncated = true;
+            if (keep_tail)
+                break;
         }
     }
 
@@ -55,7 +60,7 @@ static const command_t *parse_line(void)
     return command.name != NULL || command.truncated ? &command : NULL;
 }
 
-const command_t *stdio_text_protocol_handle(void)
+static const command_t *handle(bool keep_tail)
 {
     int symbol = getchar_timeout_us(0);
     if (symbol == PICO_ERROR_TIMEOUT)
@@ -71,7 +76,7 @@ const command_t *stdio_text_protocol_handle(void)
         }
         putchar('\n'); // Pico SDK преобразует LF в CR LF.
         line[line_length] = '\0';
-        const command_t *result = parse_line();
+        const command_t *result = parse_line(keep_tail);
         line_length = 0;
         overflow = false;
         return result;
@@ -101,4 +106,14 @@ const command_t *stdio_text_protocol_handle(void)
         }
     }
     return NULL;
+}
+
+const command_t *stdio_text_protocol_handle(void)
+{
+    return handle(false);
+}
+
+const command_t *stdio_text_protocol_handle_with_tail(void)
+{
+    return handle(true);
 }
