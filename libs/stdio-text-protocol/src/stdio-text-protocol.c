@@ -21,6 +21,14 @@ static const command_t *parse_line(bool keep_tail)
     char *cursor = line;
     while (*cursor != '\0')
     {
+        // Сохраняем весь остаток до разбиения следующего слова.
+        if (keep_tail && command.name != NULL &&
+            command.argc == STDIO_TEXT_PROTOCOL_MAX_ARGS)
+        {
+            command.tail = cursor;
+            break;
+        }
+
         if (*cursor == ' ')
         {
             *cursor++ = '\0';
@@ -47,12 +55,7 @@ static const command_t *parse_line(bool keep_tail)
         }
         else
         {
-            if (keep_tail)
-                command.tail = word;
-            else
-                command.truncated = true;
-            if (keep_tail)
-                break;
+            command.truncated = true;
         }
     }
 
