@@ -91,3 +91,5 @@
 [![4.3.3 Геометрический драйвер дисплея](https://github.com/L3V666/es-student/actions/workflows/check-4-3-3.yml/badge.svg)](https://github.com/L3V666/es-student/actions/workflows/check-4-3-3.yml)
 
 [![4.3.4 Текстовый драйвер дисплея](https://github.com/L3V666/es-student/actions/workflows/check-4-3-4.yml/badge.svg)](https://github.com/L3V666/es-student/actions/workflows/check-4-3-4.yml)
+
+[![5.1.1 Портативная метеостанция](https://github.com/L3V666/es-student/actions/workflows/check-5-1-1.yml/badge.svg)](https://github.com/L3V666/es-student/actions/workflows/check-5-1-1.yml)
